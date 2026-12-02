@@ -4,9 +4,9 @@ class Aurora < Formula
   # never in the tap.
   desc "Command for Aurora Glass: lets coding agents and scripts set the menu bar aurora"
   homepage "https://auroraglass.app/helper.html"
-  url "https://github.com/gourneau/aurora-glass/releases/download/v0.1.185/aurora-macos-0.1.185.zip"
-  version "0.1.185"
-  sha256 "e0c5cd8e154155832b47b26345c1fd139942264ccf8c8d3d52aa88fc3b0ba1f7"
+  url "https://github.com/gourneau/aurora-glass/releases/download/v0.1.186/aurora-macos-0.1.186.zip"
+  version "0.1.186"
+  sha256 "0d5c6e4c125f7863464bb7eaf911da11901d98e39d205e2be5cb871a7215a7a6"
 
   # The same binary that ships inside the direct download of Aurora Glass:
   # signed with Developer ID and covered by that build's notarization.

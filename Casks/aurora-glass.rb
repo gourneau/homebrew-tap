@@ -2,8 +2,8 @@ cask "aurora-glass" do
   # Written by cask.sh on every release: version and sha256 come from the
   # live site's builds.txt, so the cask can only ever offer a build that is
   # actually downloadable. Edit this file in the app's repo, never in the tap.
-  version "0.1.186"
-  sha256 "bfc748a7bf286d7adf3e2ea828561de3a5a49d00c32d466c3366f18a90845868"
+  version "0.1.187"
+  sha256 "960f889e063870a4cf9490540ab78545dff601f2ba7ecc402862395f72c7728e"
 
   # Every published build stays on the site at its versioned name.
   url "https://auroraglass.app/AuroraGlass-#{version}.dmg"
